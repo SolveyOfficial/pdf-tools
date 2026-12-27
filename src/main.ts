@@ -1,4 +1,5 @@
 import "./styles.css";
+import "./solvey.css";
 
 import { compress } from "./tools/compress";
 import { imagesToPdfTool } from "./tools/images-to-pdf";
@@ -35,7 +36,13 @@ const show = () => {
     panel = h(
       "section",
       { class: "panel", "aria-labelledby": `${tool.id}-heading` },
-      h("h2", { id: `${tool.id}-heading` }, tool.heading),
+      h(
+        "h1",
+        { id: `${tool.id}-heading` },
+        h("span", {}, "PDF tools."),
+        " ",
+        h("b", {}, `${tool.heading}.`),
+      ),
       h("p", { class: "panel__description" }, tool.description),
       body,
     );

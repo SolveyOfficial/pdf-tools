@@ -26,25 +26,43 @@
     <a class="skip-link" href="#main">Skip to the tools</a>
     <header class="site-header">
       <div class="wrap site-header__inner">
-        <a class="brand" href="./">
-          <img src="/src/logo.svg" alt="" width="36" height="36" />
-          <span>Solvey <strong>PDF Tools</strong></span>
+        <a class="brand" href="https://solvey.in/" aria-label="Solvey, start page">
+          <img src="/src/logo.svg" alt="" width="32" height="32" />solvey.
         </a>
-        <p class="badge">Files never leave your device</p>
+        <nav class="site-nav" aria-label="Solvey">
+          <a href="https://solvey.in/tools/">All free tools</a>
+          <a class="wide" href="https://solvey.in/services/">Services</a>
+          <a class="wide" href="https://solvey.in/portfolio/">Portfolio</a>
+          <a class="to-solvey" href="https://solvey.in/contact/">Start a project</a>
+        </nav>
       </div>
-      <nav class="wrap tabs" id="tools" aria-label="Tools"></nav>
     </header>
-    <main class="wrap" id="main" tabindex="-1"></main>
-    <footer class="wrap site-footer">
-      <p>
-        Everything happens in your browser: your files are never uploaded, and the app has
-        no tracking.
-      </p>
-      <p>
-        <a href="https://solvey.in">Made by Solvey</a> ·
-        <a href="https://solvey.in/tools/">More free tools</a> ·
-        <a href="THIRD_PARTY_NOTICES.txt">Licences</a>
-      </p>
+    <main class="wrap" id="main" tabindex="-1">
+      <nav class="tabs" id="tools" aria-label="Tools"></nav>
+      <p class="badge">Files never leave your device.</p>
+    </main>
+    <footer class="site-footer">
+      <section class="wrap for-you" aria-labelledby="for-you">
+        <h2 id="for-you">Need one made <b>for your business?</b></h2>
+        <div>
+          <p>
+            Tell us what your team still does by hand. We build software around the way
+            you work.
+          </p>
+          <a class="to-solvey" href="https://solvey.in/contact/">Start a project</a>
+        </div>
+      </section>
+      <div class="wrap small-print">
+        <p>
+          Your files are never uploaded: your own browser does the work, and nothing here
+          tracks you.
+        </p>
+        <nav aria-label="More">
+          <a href="https://solvey.in/">solvey.in</a>
+          <a href="https://solvey.in/tools/">All free tools</a>
+          <a href="THIRD_PARTY_NOTICES.txt">Licences</a>
+        </nav>
+      </div>
     </footer>
     <script type="module" src="/src/main.ts"></script>
   </body>
