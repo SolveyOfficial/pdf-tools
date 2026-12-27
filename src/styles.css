@@ -93,7 +93,7 @@ h3 {
   left: 16px;
   top: -48px;
   padding: 8px 12px;
-  border-radius: 8px;
+  border-radius: 0;
   background: var(--accent);
   color: #000;
 }
@@ -183,11 +183,6 @@ main {
   outline: none;
 }
 
-.panel h2 {
-  margin: 0 0 6px;
-  font-size: clamp(1.5rem, 4vw, 2rem);
-}
-
 .panel__description {
   max-width: 44rem;
   margin: 0 0 20px;
@@ -217,12 +212,6 @@ main {
     background-color 0.15s;
 }
 
-.drop-zone:hover,
-.drop-zone.dragging {
-  border-color: var(--accent);
-  background: var(--surface-2);
-}
-
 .drop-zone__label {
   color: #fff;
   font-family: var(--heading-font);
@@ -248,7 +237,7 @@ button {
   min-height: 40px;
   padding: 8px 16px;
   border: 1px solid var(--border);
-  border-radius: 10px;
+  border-radius: 0;
   background: var(--surface-3);
   color: var(--text);
   cursor: pointer;
@@ -339,7 +328,7 @@ input[type="number"] {
   min-height: 40px;
   padding: 8px 10px;
   border: 1px solid var(--border);
-  border-radius: 8px;
+  border-radius: 0;
   background: var(--surface-2);
   color: var(--text);
 }
@@ -366,7 +355,7 @@ input[type="number"] {
   align-items: flex-start;
   padding: 10px 12px;
   border: 1px solid var(--border);
-  border-radius: 10px;
+  border-radius: 0;
   background: var(--surface-2);
   cursor: pointer;
 }
@@ -413,7 +402,7 @@ input[type="number"] {
   gap: 8px;
   padding: 8px 10px;
   border: 1px solid var(--surface-3);
-  border-radius: 10px;
+  border-radius: 0;
   background: var(--surface-2);
 }
 
@@ -487,7 +476,7 @@ input[type="number"] {
   width: 100%;
   aspect-ratio: 1;
   overflow: hidden;
-  border-radius: 8px;
+  border-radius: 0;
   background: var(--surface-1);
 }
 
@@ -567,7 +556,7 @@ input[type="number"] {
 .status__error {
   padding: 12px 14px;
   border: 1px solid #5c2a2a;
-  border-radius: 10px;
+  border-radius: 0;
   background: #1f1012;
   color: var(--danger);
 }
